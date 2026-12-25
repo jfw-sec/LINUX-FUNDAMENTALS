@@ -646,7 +646,7 @@ at 12:00 090126 -f ./myscript.sh
 atq
 ```
 - Example of an ouput:
-![Screenshot from 2026-08-05 15-23-19.png](../_resources/Screenshot%20from%202026-08-05%2015-23-19.png)
+![Screenshot from 2026-08-05 15-23-19.png](Screenshots/Screenshot%20from%202026-08-05%2015-23-19.png)
 - **3** is the job id/no.
 - To delete a job :
 ```
@@ -685,7 +685,7 @@ echo "City        : $3"
 ```
 - Expected output:
 
-![ARG.png](../_resources/ARG.png)
+![ARG.png](Screenshots/ARG.png)
 
 ## **BACKUP SCRIPT**
 
