@@ -45,7 +45,7 @@ mv old.txt new.txt
 cp <name> home/Documents
 ```
 - Copies the file into the document folder.
-- ![Linux copy options.png](../_resources/Linux%20copy%20options.png)
+- ![Linux copy options.png](screenshots/Linux%20copy%20options.png)
 
   
 * * *
