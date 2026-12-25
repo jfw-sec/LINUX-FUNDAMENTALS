@@ -19,17 +19,17 @@ sudo adduser john
 cat /etc/passwd
 ```
 - Lists all users and their basic information.
-![ETC.png](../_resources/ETC.png)
+![ETC.png](Screenshots/ETC.png)
 - Field explanations:
-![ETCFIELD1.png](../_resources/ETCFIELD1.png)
-![ETCFIELD2.png](../_resources/ETCFIELD2.png)
+![ETCFIELD1.png](Screenshots/ETCFIELD1.png)
+![ETCFIELD2.png](Screenshots/ETCFIELD2.png)
 ```
 cat /etc/shadow
 ```
 - It stores user's hashed passwords and their validity periods.
-  ![SHADOW.png](../_resources/SHADOW.png)
+  ![SHADOW.png](Screenshots/SHADOW.png)
 - Explanation:
-![SHADOWFIELDS.png](../_resources/SHADOWFIELDS.png)
+![SHADOWFIELDS.png](Screenshots/SHADOWFIELDS.png)
 
 
 3. **DELETING USERS**
