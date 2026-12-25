@@ -1,15 +1,15 @@
 ##  FIND
-![linux file systems Screenshot.png](../_resources/linux%20file%20systems%20Screenshot.png)
+![linux file systems Screenshot.png](Screenshots/linux%20file%20systems%20Screenshot.png)
 
-![FIND.png](../_resources/FIND.png)
+![FIND.png](Screenshots/FIND.png)
 
 **LOGICAL OPERATORS**
 1. **AND (-a)**
-![AND.png](../_resources/AND.png)
+![AND.png](Screenshots/AND.png)
 2. **OR (-o)**
-![OR.png](../_resources/OR.png)
+![OR.png](Screenshots/OR.png)
 3. **NOT (-not)**
- ![NOT.png](../_resources/NOT.png)
+ ![NOT.png](Screenshots/NOT.png)
 ## FILE AND DIRECTORY OPERATIONS
 - Create a file:
 ```
