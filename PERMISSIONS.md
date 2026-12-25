@@ -3,7 +3,7 @@
 ls -l <filename>
 ```
 Eg:
-![FILEPERMS1.png](../_resources/FILEPERMS1.png)
+![FILEPERMS1.png](Screenshots/FILEPERMS1.png)
 
 ## FLAGS
 1. **r** - read
@@ -21,17 +21,17 @@ Eg:
   - **rw** - 4 + 2 = 6
   - **rx** - 4 + 1 = 5
   - **x** - 1
-  ![CHMOD 600.png](../_resources/CHMOD%20600.png)
-![chmod 777.png](../_resources/chmod%20777.png)
+  ![CHMOD 600.png](Screenshots/CHMOD%20600.png)
+![chmod 777.png](Screenshots/chmod%20777.png)
 ##  SPECIAL PERMISSIONS
 1. **SUID** - **4000** allows u to run as the file owner.
 2. **SGID** - **2000** files created inside inherit the directory's group.
 3. **STICKY BIT** - **1000** only file owner can delete their file.
-![SUID.png](../_resources/SUID.png)
-![SGID.png](../_resources/SGID.png)
+![SUID.png](Screenshots/SUID.png)
+![SGID.png](Screenshots/SGID.png)
 * * *
 ## FILE ATTRIBUTES (chattr & lsattr)
-- Provides stonger protection that permissions by making a file immutable.
+- Provides stronger protection that permissions by making a file immutable.
 - **chattr +i file** - Locks file not even root can delete it.
 - **lsattr file** - shows attributes.
 **NOTE>>** - use **sudo chattr -i file** to unlock file.
