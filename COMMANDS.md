@@ -50,7 +50,7 @@ cp <name> home/Documents
   
 * * *
 **DELETION (rm)**
-![Linux Deletion.png](../_resources/Linux%20Deletion.png)
+![Linux Deletion.png](Screenshots/Linux%20Deletion.png)
 
 * * *
 
@@ -67,7 +67,7 @@ which <name>
 ```
 find -options
 ```
-- used to find info about a file, the options include ![linux file conf.png](../_resources/linux%20file%20conf.png)
+- used to find info about a file, the options include ![linux file conf.png](Screenshots/linux%20file%20conf.png)
   
 * * *
 
@@ -174,9 +174,9 @@ cat /etc/passwd |sed 's/bin/HTB/g'
 * * *
 ## FILE INFORMATION & INODE
 - **file** - determines type of file (image, binary)
-![LINUX FILE.png](../_resources/LINUX%20FILE.png)
+![LINUX FILE.png](Screenshots/LINUX%20FILE.png)
 - **stat** - gives very deatiled info about the file:
-![linux stat.png](../_resources/linux%20stat.png)
+![linux stat.png](Screenshots/linux%20stat.png)
 - **Inode** - is a file's 'ID Number'.
 - To view a files inode:
 ```
