@@ -41,9 +41,9 @@ grep "^word" hello.txt
 grep "word$" hello.txt
 ```
 
-![GREP.png](../_resources/GREP.png)
+![GREP.png](Screenshots/GREP.png)
 - For example:
-![grep.png](../_resources/grep-1.png)
+![grep.png](Screenshots/grep-1.png)
 * * *
 
 ## HEAD 
@@ -77,28 +77,28 @@ tail -f /var/log/syslog
 ## WC (Word Count)
 - Helps you understand how much data a file contains.
 - Example:
-![WORDCOUNT.png](../_resources/WORDCOUNT.png)
-![WCexample.png](../_resources/WCexample.png)
+![WORDCOUNT.png](Screenshots/WORDCOUNT.png)
+![WCexample.png](Screenshots/WCexample.png)
 
 ## CUT
 - Splits lines into specified columns .
 - EXample:
-![CUT.png](../_resources/CUT.png)
+![CUT.png](Screenshots/CUT.png)
 - **d** = delimiter , **f** = field
 
 ## AWK
 - It reads lines and splits them into columns and processes them based on specified conditions.
-![AWK.png](../_resources/AWK.png)
+![AWK.png](Screenshots/AWK.png)
 
 ## SED 
 - It is used for various edits like adding , deleting or replacing between files.
-![SED.png](../_resources/SED.png)  
+![SED.png](Screenshots/SED.png)  
 
 ## DIFF
 - Shows the difference btwn files.
-![DIFF.png](../_resources/DIFF.png)
+![DIFF.png](Screenshots/DIFF.png)
 
 ## TR
 - Used to transform characters or character replacements.
-![TR.png](../_resources/TR.png)
+![TR.png](Screenshots/TR.png)
   
