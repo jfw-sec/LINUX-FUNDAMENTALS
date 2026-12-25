@@ -26,6 +26,6 @@ locate notes.txt
 * * *
 ## 	WHICH
 - Used to find the path info of a file
-![WHICH.png](../_resources/WHICH.png)
+![WHICH.png](Screenshots/WHICH.png)
 
 
